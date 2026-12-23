@@ -1,0 +1,15 @@
+{
+  "title": "Assassin's Creed Brotherhood",
+  "title_id": "5553085D",
+  "version": "0.0.0.2",
+  "discs": {
+    "1": {
+      "media_id": "6D88AE4F",
+      "executables": {
+        "uplaybrowser.xex": "653d566536a4f72ffaebd64fe5562bc9ca46bff4a317e00fef9ed30d06c54e0c",
+        "mp_scimitar_final_engine.xex": "1f84900816ee824376106f4ef511fb94262fb51874903546ce71398304f2e888",
+        "default.xex": "b4800f18820a9bd199b42e9146e4670fd95a3f298feb678687edd1f8109a08dc"
+      }
+    }
+  }
+}
